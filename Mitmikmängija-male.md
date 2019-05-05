@@ -23,6 +23,6 @@ Ava cmd.exe ja liigu selle projekti kaustani (ning sealt edasi iga klassi paketi
     * Liikuda projekti kausta algusesse (kus asub ka fail **build.gradle**).
     * Jooksutada käsk `gradlew jar`.
     * Nüüd peaks projekti kaustas olema juures fail **4DChessClient.jar**.
-    * Antud faili jooksutades käivitubki graafilise liidesega klient (töötab Windowsis, Linuxil ja ka MacOS-il).
+    * Antud faili jooksutades käivitubki graafilise liidesega klient (töötab *Windows*is, *Linux*is ja ka *MacOS*-is).
         * NB! Antud Java arhiiv sisaldab ka käsurea kliendi ja serveri klasse, neid saab arhiivist kopeerida ja ka
           arhiivist kustutada (näiteks 7-zip abil).
