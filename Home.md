@@ -27,8 +27,8 @@ Kompileerumiseks ja käivitamiseks tuleb veenduda, et .java failid on kõik oma 
 olema kaustas *client_OLD* ning kõik serveriga seonduv kaustas *server*.  
 Edasised käsud tuleb jooksutada *cmd.exe* abil kaustast, kus asuvad eelnevalt nimetatud kaustad kui paketid.  
 * Server:
-    * kompileerimine `javac -encoding UTF-8 server.Server.java`
-    * jooksutamine `java server.Server`. Ühendusteks kasutab porti **59059**.
+    * kompileerimine `javac -encoding UTF-8 server/Server.java`
+    * jooksutamine `java server/Server`. Ühendusteks kasutab porti **59059**.
 * Käsurea klient:
-    * kompileerimine `javac -encoding UTF-8 client_OLD.ClientCLI.java`
-    * jooksutamine `java client_OLD.ClientCLI`.
+    * kompileerimine `javac -encoding UTF-8 client_OLD/ClientCLI.java`
+    * jooksutamine `java client_OLD/ClientCLI`.
