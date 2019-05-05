@@ -24,11 +24,11 @@ Ava *cmd.exe* ja liigu selle projekti kaustani:
 ### Käsurea kliendi / Serveri jooksutamine
   
 Kompileerumiseks ja käivitamiseks tuleb veenduda, et .java failid on kõik oma paketi nimega kaustades. ClientCLI.java peab
-olema kaustas *client_OLD* ning kõik serveriga seonduv kaustas *Server*.  
+olema kaustas *client_OLD* ning kõik serveriga seonduv kaustas *server*.  
 Edasised käsud tuleb jooksutada *cmd.exe* abil kaustast, kus asuvad eelnevalt nimetatud kaustad kui paketid.  
 * Server:
     * kompileerimine `javac -encoding UTF-8 server.Server.java`
     * jooksutamine `java server.Server`. Ühendusteks kasutab porti **59059**.
 * Käsurea klient:
-    * kompileerimine `javac -encoding UTF-8 ClientCLI.java`
-    * jooksutamine `java ClientCLI`.
+    * kompileerimine `javac -encoding UTF-8 client_OLD.ClientCLI.java`
+    * jooksutamine `java client_OLD.ClientCLI`.
